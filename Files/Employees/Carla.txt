@@ -1,0 +1,5 @@
+Carla
+SHIFT|Tuesday|1st shift|8:00|12:30
+SHIFT|Thursday|1st shift|8:00|12:30
+SHIFT|Friday|2nd shift|12:30|17:00
+

@@ -1,0 +1,7 @@
+Michelle
+SHIFT|Monday|1st shift|8:00|12:30
+SHIFT|Thursday|2nd shift|12:30|17:00
+SHIFT|Friday|1st shift|8:00|12:30
+BUSY|Monday|2nd job|13:00|18:00|False
+BUSY|Wednesday|Class|16:00|19:00|False
+BUSY|Friday|2nd job|13:00|18:00|False

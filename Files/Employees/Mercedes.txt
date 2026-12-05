@@ -1,0 +1,3 @@
+Mercedes
+SHIFT|Tuesday|2nd shift|12:30|17:00
+SHIFT|Wednesday|2nd shift|12:30|17:00

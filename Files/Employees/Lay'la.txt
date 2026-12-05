@@ -1,0 +1,6 @@
+Lay'la
+SHIFT|Monday|2nd shift|12:30|17:00
+SHIFT|Wednesday|1st shift|8:00|12:30
+BUSY|Tuesday|Class|11:00|19:00|False
+BUSY|Thursday|Class|11:00|19:00|False
+
