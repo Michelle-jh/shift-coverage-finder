@@ -11,7 +11,7 @@ This is based on my Maintenance and Facilities front desk job that I have.
 How to open it:
 1. Install Unity.
 2. In Unity Hub, go to Projects > Add > "Add project from disk" and choose the
-   unzipped project folder.
+   "FinalProject_ITCS3122" in the unzipped project folder.
 3. When the project opens, double-click the scene "shiftcoveragefinder" in the
    Project panel.
 4. Press the Play button at the top of the editor and use the Game tab.
